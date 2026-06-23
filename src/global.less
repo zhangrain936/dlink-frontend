@@ -1,0 +1,460 @@
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial,
+  'Noto Sans', sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol',
+  'Noto Color Emoji';
+}
+
+.colorWeak {
+  filter: invert(80%);
+}
+
+.ant-layout {
+  min-height: 100vh;
+}
+
+.ant-pro-sider.ant-layout-sider.ant-pro-sider-fixed {
+  left: unset;
+  padding-top: 35px;
+}
+
+canvas {
+  display: block;
+}
+
+body {
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+@media (max-width: 768px) {
+  .ant-table {
+    width: 100%;
+    overflow-x: auto;
+
+    &-thead > tr,
+    &-tbody > tr {
+      > th,
+      > td {
+        white-space: pre;
+
+        > span {
+          display: block;
+        }
+      }
+    }
+  }
+}
+.logoAvatarWrapper {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid #C6C5C5;
+}
+.flag {
+  position: absolute;
+  bottom: 0px;
+  right: 0px;
+  border: 1px solid #C6C5C5;
+  background-color: #fff;
+}
+.flagLogo {
+  //border: 1px solid #C6C5C5;
+}
+
+.ant-pro-global-header {
+  margin-inline: 50px;
+  border-bottom: 1px solid rgba(135, 148, 178, .2);
+}
+
+.ant-menu {
+  font-weight: 500;
+  font-size: 18px;
+
+  .ant-menu-title-content {
+    opacity: 0.8;
+  }
+
+  .ant-menu-item {
+    padding: 15px 0;
+    margin: 15px 0;
+  }
+}
+
+.ant-menu-item-selected {
+  .ant-menu-title-content {
+    opacity: 1;
+    font-size: 22px;
+  }
+
+}
+
+.ant-btn-variant-solid{
+  background: #4090F7;
+}
+
+.ant-btn-variant-solid:not(:disabled):not(.ant-btn-disabled):hover {
+  background: #4096ff;
+  color: #fff;
+}
+.ant-btn-color-link.ant-btn-variant-link{
+  color: #fff;
+}
+.ant-page-header {
+  .ant-page-header-heading-title{
+    font-size: 30px;
+  }
+}
+.layout,.page-container {
+  background: #ffffff;
+
+  .header {
+    background: #ffffff;
+    border-bottom: 2px solid rgba(135, 148, 178, 0.2);
+    display: flex;
+    align-items: center;
+    height: 80px;
+    line-height: 80px;
+    margin-bottom: 8px;
+    .logo-right {
+      position: absolute;
+      right: 0;
+      top: 10px;
+    }
+    .logo {
+      height: 60px;
+      //line-height: 60px;
+      width: 300px;
+
+      .logo-img1 {
+        width: 65px;
+        height: 40px;
+        color: #4090f7;
+      }
+
+      .logo-img2 {
+        width: 101px;
+        height: 34px;
+      }
+    }
+
+    .header-right {
+      width: 380px;
+    }
+
+    .header-user {
+      width: 144px;
+      height: 20px;
+      font-family: Source Han Sans SC VF, sans-serif;
+      font-weight: 500;
+      font-size: 18px;
+      color: #565d6b;
+      line-height: 33px;
+    }
+
+    .header-menu {
+      border-bottom: 0;
+    }
+
+    .log-out {
+      margin-left: 58px;
+      width: 110px;
+      height: 51px;
+      background: #e0ecf6;
+      border-radius: 14px;
+      //font-family: Source Han Sans SC VF, sans-serif;
+      font-weight: 500;
+      font-family: Calibri-Bold, sans-serif;
+      font-size: 18px;
+      color: #2783b7;
+      line-height: 33px;
+      border-color: #e0ecf6;
+    }
+    .header-flex {
+      //height: 123px;
+      width: 100%;
+    }
+    .header-title {
+      //width: 159px;
+      height: 45px;
+      font-family: Source Han Sans SC VF, sans-serif;
+      font-weight: 500;
+      font-size: 36px;
+      color: #24262b;
+      line-height: 50px;
+      margin-bottom: 35px;
+    }
+  }
+  .content-body-invoice-table {
+    .content-body-table-invoice {
+      td {
+        font-size: 24px;
+      }
+      height: 71px;
+      font-size: 24px;
+      color: #24262b;
+      line-height: 71px;
+    }
+  }
+
+  .content-body {
+    padding: 0 0 20px 0;
+    td {
+      font-size: 18px;
+    }
+    .content-flex {
+      width: 100%;
+      position: absolute;
+      top: -30px;
+      right: 15px;
+
+    }
+    .content-descriptions-title {
+      height: 30px;
+      font-family: Source Han Sans SC VF, sans-serif;
+      font-size: 24px;
+      color: #4e5053;
+      line-height: 60px;
+      margin-bottom: 15px;
+    }
+    .content-descriptions-value {
+      height: 45px;
+      font-family: Source Han Sans SC VF, sans-serif;
+      font-weight: 500;
+      font-size: 24px;
+      color: #24262b;
+      line-height: 65px;
+    }
+    .content-descriptions {
+      //height: 230px;
+      padding-bottom: 10px;
+    }
+    .content-title {
+      //width: 159px;
+      height: 45px;
+      font-family: Source Han Sans SC VF, sans-serif;
+      font-weight: 500;
+      font-size: 30px;
+      color: #24262b;
+      line-height: 60px;
+      margin-bottom: 35px;
+    }
+
+    .content-right-download {
+      width: 216px;
+      height: 62px;
+      border-radius: 14px;
+      border: 1px solid #e7eaf0;
+      font-family: Source Han Sans SC VF, sans-serif;
+      font-weight: 500;
+      font-size: 24px;
+      color: #4e5053;
+      left: -10px;
+      :hover {
+        border-radius: 14px;
+        border: 1px solid #4090F7;
+
+        color: #4090F7;
+        padding: 0 22px;
+      }
+    }
+
+    .content-overview {
+      width: 100%;
+      background: #f7f8fd;
+      height: 144px;
+      padding: 40px 35px;
+      margin-bottom: 20px;
+      .content-overview-title {
+        height: 40px;
+        font-family: Source Han Sans SC VF, sans-serif;
+        font-weight: 400;
+        font-size: 18px;
+        color: #4e5053;
+        line-height: 45px;
+      }
+
+      .content-overview-data {
+      }
+
+      .content-overview-value {
+        height: 40px;
+        font-family: Source Han Sans SC VF, sans-serif;
+        font-weight: 500;
+        font-size: 24px;
+        color: #24262b;
+        line-height: 45px;
+      }
+    }
+
+    .content-table-explain {
+      font-family: Source Han Sans SC VF, sans-serif;
+      font-weight: 400;
+      font-size: 18px;
+      color: #24262b;
+    }
+  }
+
+  .content-body-table-description {
+    //height: 60px;
+    line-height: 40px;
+    padding-top: 12px;
+  }
+
+  .content-body-table {
+    font-family: Source Han Sans SC VF, sans-serif;
+    font-weight: 500;
+    font-size: 18px;
+    color: #4e5053;
+    line-height: 33px;
+
+    table {
+      border-collapse: collapse;
+      th {
+        border: none;
+        background: #ffffff;
+        font-family: Source Han Sans SC VF, sans-serif;
+        font-weight: 500;
+        font-size: 24px;
+        color: #24262b;
+        line-height: 33px;
+      }
+      .table-col-amount {
+        text-align: right;
+      }
+      .table-value-tag {
+        font-family: Source Han Sans SC VF;
+        font-weight: 500;
+        font-size: 18px;
+        color: #ffffff;
+        line-height: 40px;
+        text-align: center;
+        width: 80px;
+        border-radius: 8px;
+      }
+    }
+
+    tr {
+      height: 50px;
+    }
+
+    td {
+      background: no-repeat;
+      border: 0;
+    }
+
+    .even-row {
+      background: #f7f8fd;
+    }
+    .td-no-border {
+      border: 0;
+    }
+  }
+
+  .content-divider {
+
+    border-bottom: 2px solid rgba(135, 148, 178, 0.2);
+    margin: 18px 0;
+  }
+
+  .content-footer {
+    background: #ffffff;
+    text-align: center;
+  }
+}
+
+.action-popover-button {
+  font-family: Source Han Sans SC VF, sans-serif;
+  font-weight: 500;
+  font-size: 18px;
+  //color: #ffffff;
+  line-height: 42px;
+}
+
+.action-popover-content {
+  width: 245px;
+  height: 113px;
+
+  .ant-popover-inner {
+  }
+}
+.content-company-descriptions {
+  padding-top: 38px;
+  padding-bottom: 10px;
+  .content-company-descriptions-title {
+    padding-bottom: 20px;
+    width: 151px;
+    height: 24px;
+    font-family: Source Han Sans SC VF, sans-serif;
+    font-weight: 500;
+    font-size: 30px;
+    color: #24262b;
+    line-height: 33px;
+  }
+  .content-company-descriptions-value {
+    padding-top: 28px;
+    width: 285px;
+    font-family: Source Han Sans SC VF, sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    color: #4e5053;
+    line-height: 36px;
+  }
+}
+.list-page{
+  font-weight: 500;
+  font-size: 24px;
+  color: #4E5053;
+
+  .search-input{
+    width: 520px;
+    background: #FFFFFF;
+    border-radius: 8px;
+    border: 2px solid #D9E1E7;
+
+  }
+  .add-btn{
+    width: 152px;
+    height: 45px;
+    background: #4090F7;
+    border-radius: 10px;
+  }
+  .ant-row{
+    margin: 15px 0;
+  }
+  .card-list{
+    width: 520px;
+    height: 160px;
+    background: #FFFFFF;
+    border-radius: 16px;
+    border: 2px solid #D9E1E7;
+    .ant-row {
+      margin: 0;
+    }
+  }
+  .list-title{
+    font-weight: 500;
+    font-size: 24px;
+    color: #4E5053;
+    margin: 30px 0;
+  }
+}
+.ant-menu-inline > .ant-menu-item,.ant-menu-vertical > .ant-menu-item, .ant-menu-inline > .ant-menu-submenu > .ant-menu-submenu-title, .ant-menu-vertical > .ant-menu-submenu > .ant-menu-submenu-title{
+  color: white;
+}
+.ant-menu-light.ant-menu-submenu-popup > .ant-menu,.ant-menu-light > .ant-menu.ant-menu-submenu-popup > .ant-menu{
+  background: #4090F7;
+}
+.ant-pro-global-footer-copyright{
+  display:none
+}

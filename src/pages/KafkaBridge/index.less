@@ -1,0 +1,225 @@
+
+.Card {
+  display: flex;
+  flex-direction: row;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 20px;
+  border: 2px solid #EFF1F3;
+  gap: 20px;
+  align-items: center;
+
+  .LogoWrapper {
+    width: 80px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-items: center;
+    text-align: center;
+    border-radius: 15px;
+    border: 1px solid #EFF1F3;
+  }
+
+  .Logo {
+    object-fit: contain;
+    margin: 0 auto;
+    overflow: hidden;
+  }
+
+  .Head {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: center;
+    flex: 1;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .Subtitle {
+    font-size: .8em;
+    color: #535557;
+    font-weight: 480;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .Title {
+    font-size: 1.2em;
+    color: #56585A;
+    font-weight: 500;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}
+
+.toolbar {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  gap: 20px;
+
+  .switchLabel {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+  }
+
+  margin-top: 20px;
+  margin-bottom: 30px;
+}
+
+.subgroup {
+  display: flex;
+  flex-direction: row;
+  gap: 50px;
+}
+
+.sub {
+  flex: 1;
+}
+
+.PurchaseComplete {
+  display: flex;
+  flex-direction: column;
+
+  .PurchaseCompleteBG {
+    img {
+      width: 100%;
+    }
+
+    position: relative;
+    top: 0;
+  }
+
+  .PurchaseCompleteFooter {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+  }
+
+  .PurchaseCompleteLabel {
+    font-weight: 500;
+    font-size: 22px;
+  }
+
+  .PurchaseCompleteValue {
+    font-size: 16px;
+    color: #4E5053;
+  }
+
+  .PurchaseCompleteTop {
+    position: relative;
+  }
+
+  .PurchaseCompleteTitle {
+    font-weight: 650;
+    font-size: 30px;
+  }
+
+  .PurchaseCompleteSubTitle {
+    font-weight: 300;
+    font-size: 24px;
+  }
+
+  .PurchaseCompleteHeader {
+    position: absolute;
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    padding: 0 55px;
+    top: 95px;
+    color: #fff;
+  }
+
+  .PurchaseCompleteLeft {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .PurchaseCompleteRight {
+    display: flex;
+    align-items: center;
+  }
+}
+.PurchaseViewBtn{
+  height: 50px;
+  background: #4090F7;
+}
+.PurchaseView{
+  padding-bottom: 10px;
+  .PurchaseViewTop{
+    //padding-left: 40px;
+    background: #F7F8FD;
+    border-radius: 16px;
+    height: 136px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .PurchaseViewImage{
+    padding-left: 25%;
+  }
+  .PurchaseViewTopContent{
+    height: 69px;
+  }
+  .PurchaseViewTopRow{
+
+  }
+  .PurchaseViewTopTitle{
+    font-family: Source Han Sans SC VF;
+    font-weight: bold;
+    font-size: 1.3rem;
+    color: #24262B;
+    padding-bottom: 5px;
+  }
+  .PurchaseViewChangePlan{
+    padding-top: 5px;
+    font-family: Source Han Sans SC VF;
+    font-weight: 300;
+    font-size: 0.9rem;
+    color: #24262B;
+    text-decoration-line: underline;
+  }
+  .PurchaseViewTopRight{
+    padding-right: 15%;
+    font-family: Source Han Sans SC VF;
+    font-weight: bold;
+    font-size: 1.0rem;
+    color: #24262B;
+    text-align: right;
+  }
+  .PurchaseViewTopRightMouths{
+    font-size: 0.7rem;
+    font-weight: lighter;
+  }
+  .PurchaseViewSubTotal{
+
+    color: #24262B;
+    height: 30px;
+    margin: 15px 0;
+  }
+  .PurchaseViewDivider{
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    size: 15px;
+  }
+  .PurchaseViewSubTotalText{
+    font-weight: bold;
+    font-size: 1.1rem;
+  }
+  .PurchaseViewTotalAmount{
+    text-align: right;
+  }
+
+}
+
+

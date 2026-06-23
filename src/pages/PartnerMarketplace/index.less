@@ -1,0 +1,76 @@
+//:global(.ant-layout-content):has(.Page) {
+//  background-color: #F4F6F8;
+//}
+.Page {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  //background-color: #F4F6F8;
+
+  .Content {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+  }
+
+  .dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 100%;
+    background: #F23638;
+
+    &.Enabled {
+      background: #2FB461;
+    }
+  }
+
+
+  .LogoWrapper {
+    width: 120px;
+    border: 1px solid #EFF1F3;
+    background-color: #fff;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-items: center;
+    text-align: center;
+  }
+
+  .Logo {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    margin: 0 auto;
+  }
+
+  .Head {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+  }
+
+  .Subtitle {
+    font-size: .8em;
+    color: #535557;
+    font-weight: 480;
+  }
+
+  .Title {
+    font-size: 1.2em;
+    color: #56585A;
+    font-weight: 500;
+  }
+}
+
+.Page .Card {
+  display: inline-flex;
+  flex-direction: row;
+  justify-items: center;
+  align-items: center;
+  width: 50%;
+  box-sizing: border-box;
+  gap: 15px;
+  padding: 20px 0px;
+}

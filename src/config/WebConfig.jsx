@@ -1,0 +1,11 @@
+// export const hostName = 'https://api.dlink.cloud';
+export const hostName = `${BASE_URL}`.trim().length === 0 ? '/api' : BASE_URL;
+// export const hostName = 'http://127.0.0.1:21006';
+export const currentUserUrl = '/account/me';
+export const loginUrl = '/account/login';
+export const loginOutUrl = '/account/loginOut';
+export const signUpUrl = '/account/register-after-login';
+export const invoicePagingUrl = '/invoice/_paging';
+export const invoiceNowUrl = '/invoice/getCurrentMonth';
+export const invoiceGetIdUrl = '/invoice/get';
+export const toPayUrlUrl = '/order/create';

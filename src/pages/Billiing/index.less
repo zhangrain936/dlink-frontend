@@ -1,0 +1,85 @@
+.hbody {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.htitle {
+  font-weight: 500;
+  font-size: 18px;
+  color: #4E5053;
+}
+
+.hSubtitle {
+  font-weight: 400;
+  font-size: 14px;
+  color: #4E5053;
+  margin-top: 10px;
+}
+
+.hbox {
+  background: #FFFFFF;
+  border-radius: 14px;
+  border: 1px solid #D9E1E7;
+  padding: 20px 30px;
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.hlabel {
+  font-weight: 400;
+  font-size: 14px;
+  color: #565D6B;
+}
+
+.hvalue {
+  font-weight: 500;
+  font-size: 18px;
+  color: #363d4b;
+}
+
+.hlv {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.hpbox {
+  margin-top: 20px;
+}
+
+.paymentCard {
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+
+  .logo {
+    width: 80px;
+    height: 50px;
+    object-fit: contain;
+  }
+  .title {
+    color: #565D6B;
+    font-weight: 500;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    flex: 1 1;
+  }
+  .ops {
+    width: 120px;
+    text-align: center;
+  }
+  .used {
+    font-weight: 480;
+    font-size: 18px;
+    color: #D9E1E7;
+  }
+}
+
+.hpbox :global(.ant-pro-card .ant-pro-card-body) {
+padding: 0;
+}
